@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-30T17:33:38.051141",
+  "generated_at": "2026-12-02T00:33:30.272929",
   "total": 535,
   "resumen": {
-    "churn_detectado": 301,
-    "riesgo": 48,
-    "sin_clasificar": 199,
+    "churn_detectado": 300,
+    "riesgo": 47,
+    "sin_clasificar": 201,
     "top_categorias": {
-      "Sin clasificar": 199,
+      "Sin clasificar": 201,
       "Fallo en la plataforma": 111,
-      "Problemas de calidad": 99,
+      "Problemas de calidad": 98,
       "Fallo en el onboarding": 33,
       "Fuera del alcance del plan": 22,
       "No justifica precio": 19,
       "Sin impacto real en su negocio": 16,
       "Negocio cerrado": 15,
-      "Problema de soporte": 11,
+      "Problema de soporte": 10,
       "Promesa irreal": 7
     },
     "top_subcategorias": {
-      "identidad-visual-no-respetada": 74,
+      "identidad-visual-no-respetada": 73,
       "errores-tecnicos": 61,
       "fallo-conexion-rrss": 51,
       "problemas-inicio-sesion": 41,
       "friccion-ux-app": 33,
-      "contenido-generico": 25,
+      "contenido-generico": 24,
       "falta-recursos-formacion": 22,
       "roi-no-justificado": 18,
       "precio-demasiado-alto": 17,
@@ -11018,12 +11018,12 @@
       "resumen_ia": "",
       "paso1_comprension": "",
       "razon_categoria": "",
-      "hs_churn_reason": null,
-      "hs_churn_date": null,
-      "hs_url": "https://app.hubspot.com/contacts/25808060/company/6582040799",
-      "sin_registro_hs": false,
+      "hs_churn_reason": "",
+      "hs_churn_date": "",
+      "hs_url": "",
+      "sin_registro_hs": true,
       "fuente_analisis": "transcript",
-      "actualizado": "2026-03-31 06:59"
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Gonzalo Rosales",
@@ -11049,7 +11049,7 @@
       "hs_url": "",
       "sin_registro_hs": true,
       "fuente_analisis": "transcript",
-      "actualizado": "2026-11-30 17:33"
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Franco Ferretti",
@@ -11101,7 +11101,7 @@
       "hs_url": "",
       "sin_registro_hs": true,
       "fuente_analisis": "transcript",
-      "actualizado": "2026-11-30 17:33"
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Kamila Jiménez",
@@ -11127,7 +11127,7 @@
       "hs_url": "",
       "sin_registro_hs": true,
       "fuente_analisis": "transcript",
-      "actualizado": "2026-11-30 17:33"
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Victor Ortega",
@@ -11153,7 +11153,7 @@
       "hs_url": "",
       "sin_registro_hs": true,
       "fuente_analisis": "transcript",
-      "actualizado": "2026-11-30 17:33"
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Kamila Jiménez",
@@ -11179,7 +11179,7 @@
       "hs_url": "",
       "sin_registro_hs": true,
       "fuente_analisis": "transcript",
-      "actualizado": "2026-11-30 17:33"
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Franco Ferretti",
@@ -11205,7 +11205,7 @@
       "hs_url": "",
       "sin_registro_hs": true,
       "fuente_analisis": "transcript",
-      "actualizado": "2026-11-30 17:33"
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Martina Benalcazar",
@@ -11231,55 +11231,59 @@
       "hs_url": "",
       "sin_registro_hs": true,
       "fuente_analisis": "transcript",
-      "actualizado": "2026-11-30 17:33"
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Franco Ferretti",
       "cliente": "Mario Luis González Díaz",
-      "fecha": "2026-03-12",
+      "fecha": "2026-12-03 00:00:00",
       "mes": "2026-03",
       "participantes": "Mario Luis González Díaz, Franco Ferretti",
       "duracion": "5.2",
       "llamada_id": "24093",
-      "displayText": "Mario expresa insatisfacción con el servicio debido a dificultades para contactarlos y falta de atención personalizada.\nPercepción de frustración y pérdida de dinero por la falta de soporte efectivo.\nLa aplicación es considerada difícil de usar y no ha logrado completar los requisitos, aumentando su descontento.\nIntentos fallidos de comunicación por teléfono, WhatsApp y email, reforzando la percepción de falta de soporte humano.\nPrefiere un servicio más humano y directo, ya que la IA no le proporciona soluciones adecuadas.\nDecidió cancelar el servicio tras varios intentos fallidos y siente que no recibe valor por el pago.\nNo utilizó completamente la aplicación por su complejidad y encontró el proceso inicial complicado.\nReconoce que el formulario inicial fue difícil y desea una experiencia más sencilla.\nGestionar la cancelación del servicio según la solicitud de Mario.\nMantener la puerta abierta para futuras oportunidades, considerando una propuesta más sencilla y personalizada.",
-      "contactId": "2454401",
-      "esChurn": "sí",
-      "categoria": "Problema de soporte",
-      "subcategorias": [
-        "respuesta-soporte-lenta",
-        "problemas-no-resueltos",
-        "falta-soporte-dedicado"
-      ],
-      "confianza": 0.85,
-      "nivel_riesgo": "alto",
-      "motivo_principal": "Problema de soporte",
-      "resumen_ia": "Mario expresa insatisfacción con el servicio debido a dificultades para contactarlos y falta de atención personalizada.\nPercepción de frustración y pérdida de dinero por la falta de soporte efectivo.\nLa aplicación es considerada difícil de usar y no ha logrado completar los requisitos, aumentando su descontento.\nIntentos fallidos de comunicación por teléfono, WhatsApp y email, reforzando la percepción de falta de soporte humano.\nPrefiere un servicio más humano y directo, ya que la IA no le proporciona soluciones adecuadas.\nDecidió cancelar el servicio tras varios intentos fallidos y siente que no recibe valor por el pago.\nNo utilizó completamente la aplicación por su complejidad y encontró el proceso inicial complicado.\nReconoce que el formulario inicial fue difícil y desea una experiencia más sencilla.\nGestionar la cancelación del servicio según la solicitud de Mario.\nMantener la puerta abierta para futuras oportunidades, considerando una propuesta más sencilla y personalizada.",
-      "fuente_analisis": "ai_reasoning_v2",
-      "actualizado": "2026-03-16 10:19"
+      "displayText": "General Information\nMario expresa insatisfacción con el servicio debido a dificultades para contactarlos y falta de atención personalizada.\nPercepción de frustración y pérdida de dinero por la falta de soporte efectivo.\nLa aplicación es considerada difícil de usar y no ha logrado completar los requisitos, aumentando su descontento.\nIntentos fallidos de comunicación por teléfono, WhatsApp y email, reforzando la percepción de falta de soporte humano.\nPrefiere un servicio más humano y directo, ya que la IA no le proporciona soluciones adecuadas.\nDecidió cancelar el servicio tras varios intentos fallidos y siente que no recibe valor por el pago.\nNo utilizó completamente la aplicación por su complejidad y encontró el proceso inicial complicado.\nReconoce que el formulario inicial fue difícil y desea una experiencia más sencilla.\nNext Steps\nGestionar la cancelación del servicio según la solicitud de Mario.\nMantener la puerta abierta para futuras oportunidades, considerando una propuesta más sencilla y personalizada.",
+      "contactId": "",
+      "esChurn": "sin datos",
+      "categoria": "Sin clasificar",
+      "subcategorias": [],
+      "confianza": 0.0,
+      "nivel_riesgo": "bajo",
+      "motivo_principal": "Error en análisis",
+      "resumen_ia": "",
+      "paso1_comprension": "",
+      "razon_categoria": "",
+      "hs_churn_reason": "",
+      "hs_churn_date": "",
+      "hs_url": "",
+      "sin_registro_hs": true,
+      "fuente_analisis": "transcript",
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Gonzalo Rosales",
       "cliente": "Alvaro Vilas Casado",
-      "fecha": "2026-03-12",
+      "fecha": "2026-12-03 00:00:00",
       "mes": "2026-03",
       "participantes": "Alvaro Vilas Casado, Gonzalo Rosales",
       "duracion": "8.6",
       "llamada_id": "24058",
-      "displayText": "Álvaro mostró interés inicial en la solución, pero enfrenta problemas de cobertura en su apartamento que afectan la comunicación.\nDificultades técnicas con el enlace de Markup, incluyendo confusión sobre la versión instalada y problemas de acceso a la interfaz.\nÁlvaro ha instalado la extensión, pero no está seguro si está usando la versión correcta, lo que genera confusión y posibles fallos en la funcionalidad.\nHa enviado enlaces por WhatsApp y correo, pero no logra acceder a la versión actual ni a las opciones esperadas en la interfaz.\nSe propuso realizar una videollamada para revisar en tiempo real y solucionar los problemas técnicos.\nProgramar una videollamada para revisar en vivo el problema con la extensión y el acceso a la versión actual.\nConfirmar que Álvaro recibe y puede acceder al enlace de Google Meet enviado previamente.\nRealizar demostración en tiempo real para resolver dudas sobre la versión de la extensión y asegurar su correcto funcionamiento.",
-      "contactId": "1825151",
-      "esChurn": "riesgo",
-      "categoria": "Problemas de calidad",
-      "subcategorias": [
-        "contenido-generico",
-        "cambios-no-aplicados",
-        "identidad-visual-no-respetada"
-      ],
-      "confianza": 0.6,
+      "displayText": "General Information\nÁlvaro mostró interés inicial en la solución, pero enfrenta problemas de cobertura en su apartamento que afectan la comunicación.\nDificultades técnicas con el enlace de Markup, incluyendo confusión sobre la versión instalada y problemas de acceso a la interfaz.\nÁlvaro ha instalado la extensión, pero no está seguro si está usando la versión correcta, lo que genera confusión y posibles fallos en la funcionalidad.\nHa enviado enlaces por WhatsApp y correo, pero no logra acceder a la versión actual ni a las opciones esperadas en la interfaz.\nSe propuso realizar una videollamada para revisar en tiempo real y solucionar los problemas técnicos.\nNext Steps\nProgramar una videollamada para revisar en vivo el problema con la extensión y el acceso a la versión actual.\nConfirmar que Álvaro recibe y puede acceder al enlace de Google Meet enviado previamente.\nRealizar demostración en tiempo real para resolver dudas sobre la versión de la extensión y asegurar su correcto funcionamiento.",
+      "contactId": "",
+      "esChurn": "sin datos",
+      "categoria": "Sin clasificar",
+      "subcategorias": [],
+      "confianza": 0.0,
       "nivel_riesgo": "bajo",
-      "motivo_principal": "Problemas de calidad del contenido/servicio",
-      "resumen_ia": "Álvaro mostró interés inicial en la solución, pero enfrenta problemas de cobertura en su apartamento que afectan la comunicación.\nDificultades técnicas con el enlace de Markup, incluyendo confusión sobre la versión instalada y problemas de acceso a la interfaz.\nÁlvaro ha instalado la extensión, pero no está seguro si está usando la versión correcta, lo que genera confusión y posibles fallos en la funcionalidad.\nHa enviado enlaces por WhatsApp y correo, pero no logra acceder a la versión actual ni a las opciones esperadas en la interfaz.\nSe propuso realizar una videollamada para revisar en tiempo real y solucionar los problemas técnicos.\nProgramar una videollamada para revisar en vivo el problema con la extensión y el acceso a la versión actual.\nConfirmar que Álvaro recibe y puede acceder al enlace de Google Meet enviado previamente.\nRealizar demostración en tiempo real para resolver dudas sobre la versión de la extensión y asegurar su correcto funcionamiento.",
-      "fuente_analisis": "ai_reasoning_v2",
-      "actualizado": "2026-03-16 10:19"
+      "motivo_principal": "Error en análisis",
+      "resumen_ia": "",
+      "paso1_comprension": "",
+      "razon_categoria": "",
+      "hs_churn_reason": "",
+      "hs_churn_date": "",
+      "hs_url": "",
+      "sin_registro_hs": true,
+      "fuente_analisis": "transcript",
+      "actualizado": "2026-12-02 00:33"
     },
     {
       "owner": "Gonzalo Rosales",
